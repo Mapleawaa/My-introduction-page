@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CyreneNight Header</title>
+    <link rel='stylesheet' href='https://chinese-fonts-cdn.deno.dev/packages/maple-mono-cn/dist/MapleMono-CN-Regular/result.css' />
+    <style>
+        body {
+            margin: 0;
+            padding: 0;
+            background: transparent;
+            overflow: hidden;
+        }
+        
+        .header-container {
+            padding: 40px 0;
+            background: radial-gradient(ellipse at center, rgba(102, 126, 234, 0.1) 0%, transparent 70%);
+        }
+        
+        .main-title {
+            font-size: 3.2rem;
+            margin: 0;
+            font-family: 'PingFang SC', 'Helvetica Neue', Arial, sans-serif;
+            font-weight: 300;
+            letter-spacing: 2px;
+            text-align: center;
+            color: #333;
+        }
+        
+        .name {
+            background: linear-gradient(120deg, #667eea 0%, #764ba2 50%, #f093fb 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+            font-style: italic;
+            font-weight: 600;
+            font-size: 4rem;
+            filter: drop-shadow(0 8px 32px rgba(17, 35, 113, 0.3));
+            text-shadow: 0 0 40px rgba(118, 75, 162, 0.5);
+            position: relative;
+            display: inline-block;
+            animation: glow 2s ease-in-out infinite alternate;
+        }
+        
+        @keyframes glow {
+            from {
+                filter: drop-shadow(0 8px 32px rgba(102, 126, 234, 0.3));
+            }
+            to {
+                filter: drop-shadow(0 8px 32px rgba(118, 75, 162, 0.6));
+            }
+        }
+        
+        .quote-container {
+            margin: 60px auto;
+            padding: 60px 30px;
+            background: radial-gradient(ellipse at center, rgba(253, 173, 199, 0.08) 0%, transparent 70%);
+            border-radius: 30px;
+            position: relative;
+            max-width: 850px;
+        }
+        
+        .cherry-top {
+            position: absolute;
+            top: 20px;
+            right: 30px;
+            font-size: 2rem;
+            opacity: 0.1;
+            color: #FDADC7;
+        }
+        
+        .cherry-bottom {
+            position: absolute;
+            bottom: 20px;
+            left: 30px;
+            font-size: 1.5rem;
+            opacity: 0.1;
+            color: #FDADC7;
+        }
+        
+        .quote-left {
+            text-align: left;
+            margin-bottom: 45px;
+            padding-left: 20px;
+        }
+        
+        .quote-left p {
+            font-size: 1.5rem;
+            line-height: 2;
+            margin: 0;
+            background: linear-gradient(120deg, #FDADC7 0%, #FF8FB1 30%, #FFB5C5 70%, #FFC8DD 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+            font-style: italic;
+            font-weight: 500;
+            letter-spacing: 1.2px;
+            font-family: 'PingFang SC', 'Hiragino Sans GB', sans-serif;
+            filter: drop-shadow(0 6px 20px rgba(253, 173, 199, 0.25));
+        }
+        
+        .quote-right {
+            text-align: right;
+            padding-right: 20px;
+        }
+        
+        .quote-right p {
+            font-size: 1.25rem;
+            line-height: 1.8;
+            margin: 0;
+            color: #E879A6;
+            font-weight: 400;
+            letter-spacing: 0.8px;
+            font-family: 'PingFang SC', 'Hiragino Sans GB', sans-serif;
+            opacity: 0.85;
+            text-shadow: 0 2px 8px rgba(232, 121, 166, 0.2);
+        }
+        
+        /* 深色模式适配 */
+        @media (prefers-color-scheme: dark) {
+            .main-title {
+                color: #fff;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="header-container">
+        <h1 class="main-title">
+            Hello, I'm<br/>
+            <span class="name">CyreneNight</span>
+        </h1>
+    </div>
+    
+    <div class="quote-container">
+        <div class="cherry-top">🌸</div>
+        
+        <div class="quote-left">
+            <p>这一定是一个不同以往的浪漫故事……</p>
+        </div>
+        
+        <div class="quote-right">
+            <p>你也是这么想的，对吧？</p>
+        </div>
+        
+        <div class="cherry-bottom">🌸</div>
+    </div>
+</body>
+</html>
